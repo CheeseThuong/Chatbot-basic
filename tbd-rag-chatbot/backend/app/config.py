@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     GEMINI_API_KEY: str = ""
 
     # Model ID cho viec sinh cau tra loi
-    GEMINI_MODEL_ID: str = "gemini-3.5-flash"
+    GEMINI_MODEL_ID: str = "gemini-2.5-flash"
 
     # Model ID cho viec nhung van ban (embedding)
     GEMINI_EMBED_MODEL: str = "gemini-embedding-001"
@@ -53,6 +53,13 @@ class Settings(BaseSettings):
     @property
     def backend_root(self) -> Path:
         return Path(__file__).resolve().parent.parent
+
+    @property
+    def chroma_persist_path(self) -> Path:
+        p = Path(self.CHROMA_PERSIST_DIR)
+        if not p.is_absolute():
+            return self.backend_root / p
+        return p
 
     @property
     def data_dir_path(self) -> Path:

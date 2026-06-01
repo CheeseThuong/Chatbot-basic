@@ -134,13 +134,14 @@ export function ChatPanel({
         );
       } finally {
         setIsLoading(false);
-        inputRef.current?.focus();
+        setTimeout(() => {
+          inputRef.current?.focus();
+        }, 50);
       }
     },
     [input, isLoading, conversationId, onSourcesUpdate],
   );
 
-  // Xu ly phim Enter (gui), Shift+Enter (xuong dong)
   const handleKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();

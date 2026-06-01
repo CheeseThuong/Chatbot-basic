@@ -39,8 +39,8 @@ def get_client() -> PersistentClient:
     """
     global _chroma_client
     if _chroma_client is None:
-        _chroma_client = chromadb.PersistentClient(path=settings.CHROMA_PERSIST_DIR)
-        logger.info("Da ket noi ChromaDB tai: %s", settings.CHROMA_PERSIST_DIR)
+        _chroma_client = chromadb.PersistentClient(path=str(settings.chroma_persist_path))
+        logger.info("Da ket noi ChromaDB tai: %s", str(settings.chroma_persist_path))
     return _chroma_client
 
 

@@ -53,26 +53,30 @@ def main():
     except Exception as e:
         print(f"- Lỗi khi đọc trang web cục bộ: {str(e)}")
         
-    # Đọc curated FAQ
-    faq_path = settings.faq_file_path
-    if faq_path.exists():
-        try:
-            with open(faq_path, "r", encoding="utf-8") as f:
-                faqs = json.load(f)
-                for entry in faqs:
-                    all_documents.append({
-                        "content": f"Câu hỏi thường gặp: {entry['question']}\nTrả lời: {entry['answer']}",
-                        "source": entry.get("source_url") or "data/raw/faq/curated_faq.json",
-                        "source_type": "curated_faq",
-                        "title": entry.get("source_title") or "Câu hỏi thường gặp đã biên soạn",
-                        "original_url": entry.get("source_url") or "",
-                        "local_path": "data/raw/faq/curated_faq.json"
-                    })
-            print(f"- Đã thu thập {len(faqs)} câu hỏi FAQ thường gặp.")
-        except Exception as e:
-            print(f"- Lỗi khi đọc curated_faq.json: {str(e)}")
+    # Đọc tất cả file curated FAQ trong thư mục FAQ
+    faq_dir = settings.faq_dir_path
+    if faq_dir.exists():
+        faq_count = 0
+        for faq_file in faq_dir.glob("*.json"):
+            try:
+                with open(faq_file, "r", encoding="utf-8") as f:
+                    faqs = json.load(f)
+                    for entry in faqs:
+                        all_documents.append({
+                            "content": f"Câu hỏi thường gặp: {entry['question']}\nTrả lời: {entry['answer']}",
+                            "source": entry.get("source_url") or f"data/raw/faq/{faq_file.name}",
+                            "source_type": "curated_faq",
+                            "title": entry.get("source_title") or "Câu hỏi thường gặp đã biên soạn",
+                            "original_url": entry.get("source_url") or "",
+                            "local_path": f"data/raw/faq/{faq_file.name}"
+                        })
+                    faq_count += len(faqs)
+                print(f"- Đã thu thập {len(faqs)} câu hỏi FAQ từ '{faq_file.name}'.")
+            except Exception as e:
+                print(f"- Lỗi khi đọc tệp FAQ '{faq_file.name}': {str(e)}")
+        print(f"- Tổng số câu hỏi FAQ đã thu thập: {faq_count}")
     else:
-        print("- Cảnh báo: Không tìm thấy tệp tin curated_faq.json")
+        print("- Cảnh báo: Không tìm thấy thư mục FAQ")
         
     # Đọc files upload
     uploaded_dir = settings.uploaded_files_dir_path

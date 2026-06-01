@@ -399,7 +399,11 @@ async def run(question: str, conversation_id: Optional[str] = None) -> dict:
 
     # Tải dữ liệu FAQ
     faq_data, faq_hash = load_faq_data()
-    db_count = get_collection().count()
+    try:
+        db_count = get_collection().count()
+    except Exception as e:
+        logger.error("Lỗi khi kết nối/đếm ChromaDB collection: %s", str(e))
+        db_count = -1
 
     # Step 3: FAQ direct answer (Fast Path)
     norm_q = normalize_vietnamese_text(question)

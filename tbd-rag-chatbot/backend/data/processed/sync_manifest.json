@@ -5,7 +5,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_hoc-phi.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_hoc-phi.md",
-    "last_fetched_at": "2026-06-01T05:11:17.650649+00:00",
+    "last_fetched_at": "2026-06-01T11:26:27.013719+00:00",
     "content_hash": "23b42a494cebb1ae74a8ce63bd25ea24d404df42e6b3aeb9d35fd643cfc16d38",
     "error": null
   },
@@ -15,8 +15,8 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\index.json",
     "local_markdown": "data\\raw\\web_pages\\index.md",
-    "last_fetched_at": "2026-06-01T05:11:16.009319+00:00",
-    "content_hash": "d07c48ab7de4e4f7c36b5346c3ec6a0f349b851beb0a77cc654538683eb5705e",
+    "last_fetched_at": "2026-06-01T11:26:25.419660+00:00",
+    "content_hash": "99427eed1f2ab83c846f0c575f63877e4eec08e19c4200d80332e5564d112bb2",
     "error": null
   },
   {
@@ -25,7 +25,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_hoi-dap.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_hoi-dap.md",
-    "last_fetched_at": "2026-06-01T05:11:19.184075+00:00",
+    "last_fetched_at": "2026-06-01T11:26:28.535574+00:00",
     "content_hash": "db91baba9ad0d4970ad13ad87d26cff16d5beebd7cfd9bbfee96c583505ab155",
     "error": null
   },
@@ -35,7 +35,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_hoc-bong-va-ho-tro-tai-chinh.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_hoc-bong-va-ho-tro-tai-chinh.md",
-    "last_fetched_at": "2026-06-01T05:11:20.694013+00:00",
+    "last_fetched_at": "2026-06-01T11:26:30.072471+00:00",
     "content_hash": "b0126fe96b11994513a94b8b37dae585dcd79ad82b6d862708ba710fff53a06f",
     "error": null
   },
@@ -45,8 +45,8 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_thong-tin-xet-tuyen.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_thong-tin-xet-tuyen.md",
-    "last_fetched_at": "2026-06-01T05:11:22.089729+00:00",
-    "content_hash": "ac2b177dceb4fcf507cd26b0f041d4f7fe53538ceab5d0e7520bfc4b83214968",
+    "last_fetched_at": "2026-06-01T11:26:31.517473+00:00",
+    "content_hash": "be2b574d6430521e84d10137f91ce82d2dd390e3a12160ff5e0abc5b95400de6",
     "error": null
   },
   {
@@ -55,7 +55,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_10-ly-do-chon-tbd.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_10-ly-do-chon-tbd.md",
-    "last_fetched_at": "2026-06-01T05:11:23.545979+00:00",
+    "last_fetched_at": "2026-06-01T11:26:32.853842+00:00",
     "content_hash": "5b9c8fa43a58497559d9c9ad729e04b197e84117965a3e5c4ef075573ec3b8c7",
     "error": null
   },
@@ -65,7 +65,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\sinh-vien_lien-he-dat-lich-hen.json",
     "local_markdown": "data\\raw\\web_pages\\sinh-vien_lien-he-dat-lich-hen.md",
-    "last_fetched_at": "2026-06-01T05:11:24.757154+00:00",
+    "last_fetched_at": "2026-06-01T11:26:34.296631+00:00",
     "content_hash": "a60ebaa2e553416aab6bcef48f5222c8e65a9020d40d0c6d8034d2edba30577f",
     "error": null
   },
@@ -75,7 +75,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\thong-bao_thong-bao-ve-muc-thu-hoc-phi-le-phi-va-cac-quy-dinh-hoan-tra-ho-so-hoc-phi-le-phi-ap-dung-cho-nam-hoc-2026-2027.json",
     "local_markdown": "data\\raw\\web_pages\\thong-bao_thong-bao-ve-muc-thu-hoc-phi-le-phi-va-cac-quy-dinh-hoan-tra-ho-so-hoc-phi-le-phi-ap-dung-cho-nam-hoc-2026-2027.md",
-    "last_fetched_at": "2026-06-01T05:11:26.324653+00:00",
+    "last_fetched_at": "2026-06-01T11:26:35.874987+00:00",
     "content_hash": "489dfbe4b4652f0f209909ca9a5a3aa088ee13376818dd3b9baa096a0a211466",
     "error": null
   },
@@ -85,8 +85,8 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tin-tuc_truong-dai-hoc-thai-binh-duong-cong-bo-hon-400-suat-hoc-bong-tuyen-sinh-nam-2026.json",
     "local_markdown": "data\\raw\\web_pages\\tin-tuc_truong-dai-hoc-thai-binh-duong-cong-bo-hon-400-suat-hoc-bong-tuyen-sinh-nam-2026.md",
-    "last_fetched_at": "2026-06-01T05:11:27.774515+00:00",
-    "content_hash": "eea994f3ea39a116ee6d249a7aa75bba11283cc681cb5e5aeaec8ea71764f97e",
+    "last_fetched_at": "2026-06-01T11:26:37.451760+00:00",
+    "content_hash": "00fd369fa887820a50d29b29d55d44b19c204b093cd8f4609e15237d1dd794a3",
     "error": null
   },
   {
@@ -95,7 +95,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyensinh_index.json",
     "local_markdown": "data\\raw\\web_pages\\tuyensinh_index.md",
-    "last_fetched_at": "2026-06-01T05:11:29.077895+00:00",
+    "last_fetched_at": "2026-06-01T11:26:38.838634+00:00",
     "content_hash": "197a150637a06a3bf8a108c2005ec539b90f8906fead5f6f12cb00999117f0bf",
     "error": null
   }

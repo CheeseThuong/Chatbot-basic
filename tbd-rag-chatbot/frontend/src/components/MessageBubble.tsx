@@ -1,6 +1,107 @@
 import { useEffect, useState } from 'react';
 import type { ChatMessage } from '../types';
 
+// Helper to parse bold (**) and italic (*)
+const renderFormattedText = (text: string) => {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return <strong key={idx}>{part.slice(2, -2)}</strong>;
+    }
+    const italicParts = part.split(/(\*[^*]+\*)/g);
+    return italicParts.map((subPart, subIdx) => {
+      if (subPart.startsWith('*') && subPart.endsWith('*')) {
+        return <em key={`${idx}-${subIdx}`}>{subPart.slice(1, -1)}</em>;
+      }
+      return subPart;
+    });
+  });
+};
+
+// Helper to format paragraphs, headers, and bulleted/numbered lists
+function formatMessageContent(content: string): React.ReactNode {
+  const lines = content.split('\n');
+  const elements: React.ReactNode[] = [];
+  let currentListType: 'ul' | 'ol' | null = null;
+  let currentList: React.ReactNode[] = [];
+
+  const flushList = (key: number) => {
+    if (currentList.length > 0) {
+      if (currentListType === 'ul') {
+        elements.push(<ul key={`ul-${key}`} className="markdown-list">{currentList}</ul>);
+      } else {
+        elements.push(<ol key={`ol-${key}`} className="markdown-list">{currentList}</ol>);
+      }
+      currentList = [];
+      currentListType = null;
+    }
+  };
+
+  lines.forEach((line, idx) => {
+    const trimmed = line.trim();
+    const isBullet = trimmed.startsWith('* ') || trimmed.startsWith('- ') || trimmed.startsWith('• ');
+    const isNumbered = /^\d+\.\s+/.test(trimmed);
+
+    if (isBullet) {
+      if (currentListType !== 'ul') {
+        flushList(idx);
+        currentListType = 'ul';
+      }
+      const cleanLine = trimmed.replace(/^[*\-•]\s+/, '');
+      currentList.push(
+        <li key={`li-${idx}`} className="markdown-list-item">
+          {renderFormattedText(cleanLine)}
+        </li>
+      );
+    } else if (isNumbered) {
+      if (currentListType !== 'ol') {
+        flushList(idx);
+        currentListType = 'ol';
+      }
+      const cleanLine = trimmed.replace(/^\d+\.\s+/, '');
+      currentList.push(
+        <li key={`li-${idx}`} className="markdown-list-item">
+          {renderFormattedText(cleanLine)}
+        </li>
+      );
+    } else {
+      flushList(idx);
+      if (trimmed === '') {
+        elements.push(<div key={`br-${idx}`} className="markdown-para-spacing" />);
+      } else {
+        if (trimmed.startsWith('### ')) {
+          elements.push(
+            <h4 key={`h3-${idx}`} className="markdown-h4">
+              {renderFormattedText(trimmed.substring(4))}
+            </h4>
+          );
+        } else if (trimmed.startsWith('## ')) {
+          elements.push(
+            <h3 key={`h2-${idx}`} className="markdown-h3">
+              {renderFormattedText(trimmed.substring(3))}
+            </h3>
+          );
+        } else if (trimmed.startsWith('# ')) {
+          elements.push(
+            <h2 key={`h1-${idx}`} className="markdown-h2">
+              {renderFormattedText(trimmed.substring(2))}
+            </h2>
+          );
+        } else {
+          elements.push(
+            <p key={`p-${idx}`} className="markdown-paragraph">
+              {renderFormattedText(line)}
+            </p>
+          );
+        }
+      }
+    }
+  });
+
+  flushList(lines.length);
+  return elements;
+}
+
 interface MessageBubbleProps {
   message: ChatMessage;
   showDebug?: boolean;
@@ -58,8 +159,7 @@ export function MessageBubble({ message, showDebug = false }: MessageBubbleProps
         </div>
       ) : (
         <div className="bubble-content">
-          {/* Hien thi noi dung dang van ban thuong (khong render HTML) */}
-          <span style={{ whiteSpace: 'pre-wrap' }}>{message.content}</span>
+          {formatMessageContent(message.content)}
         </div>
       )}
 

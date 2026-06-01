@@ -284,27 +284,31 @@ async def ingest_local(request: IngestLocalRequest = IngestLocalRequest(rebuild=
         logger.error("Loi khi doc web pages local: %s", str(e))
         failed_count += 1
 
-    # 2. Tai curated FAQ
-    faq_path = settings.faq_file_path
-    if faq_path.exists():
-        try:
-            with open(faq_path, "r", encoding="utf-8") as f:
-                faqs = json.load(f)
-                for entry in faqs:
-                    all_documents.append({
-                        "content": f"Câu hỏi thường gặp: {entry['question']}\nTrả lời: {entry['answer']}",
-                        "source": entry.get("source_url") or "data/raw/faq/curated_faq.json",
-                        "source_type": "curated_faq",
-                        "title": entry.get("source_title") or "Câu hỏi thường gặp đã biên soạn",
-                        "original_url": entry.get("source_url") or "",
-                        "local_path": "data/raw/faq/curated_faq.json"
-                    })
-            logger.info("Da nap %d cau hoi curated FAQ", len(faqs))
-        except Exception as e:
-            logger.error("Loi khi doc file curated_faq.json: %s", str(e))
-            failed_count += 1
+    # 2. Tai curated FAQ va additional FAQ tu thu muc faq
+    faq_dir = settings.faq_dir_path
+    if faq_dir.exists():
+        faq_count = 0
+        for faq_file in faq_dir.glob("*.json"):
+            try:
+                with open(faq_file, "r", encoding="utf-8") as f:
+                    faqs = json.load(f)
+                    for entry in faqs:
+                        all_documents.append({
+                            "content": f"Câu hỏi thường gặp: {entry['question']}\nTrả lời: {entry['answer']}",
+                            "source": entry.get("source_url") or f"data/raw/faq/{faq_file.name}",
+                            "source_type": "curated_faq",
+                            "title": entry.get("source_title") or "Câu hỏi thường gặp đã biên soạn",
+                            "original_url": entry.get("source_url") or "",
+                            "local_path": f"data/raw/faq/{faq_file.name}"
+                        })
+                    faq_count += len(faqs)
+                logger.info("Da nap %d cau hoi tu '%s'", len(faqs), faq_file.name)
+            except Exception as e:
+                logger.error("Loi khi doc file FAQ '%s': %s", faq_file.name, str(e))
+                failed_count += 1
+        logger.info("Tong so cau hoi FAQ da nap: %d", faq_count)
     else:
-        logger.warning("Khong tim thay file curated_faq.json de ingest")
+        logger.warning("Khong tim thay thu muc FAQ de ingest")
 
     # 3. Tai file uploaded_files
     uploaded_dir = settings.uploaded_files_dir_path

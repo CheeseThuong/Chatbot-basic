@@ -1010,3 +1010,40 @@ html, body {
     font-size: 14px;
   }
 }
+
+/* --- Markdown Styles for Message Bubble --- */
+.markdown-paragraph {
+  margin-bottom: 8px;
+}
+.markdown-paragraph:last-child {
+  margin-bottom: 0;
+}
+.markdown-list {
+  margin-left: 20px;
+  margin-bottom: 12px;
+  padding-left: 0;
+}
+.markdown-list:last-child {
+  margin-bottom: 0;
+}
+.markdown-list-item {
+  margin-bottom: 4px;
+  list-style-position: outside;
+}
+.markdown-list-item:last-child {
+  margin-bottom: 0;
+}
+.markdown-para-spacing {
+  height: 8px;
+}
+.markdown-h2, .markdown-h3, .markdown-h4 {
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+.message-bubble.user .markdown-h2,
+.message-bubble.user .markdown-h3,
+.message-bubble.user .markdown-h4 {
+  color: #FFFFFF;
+}
