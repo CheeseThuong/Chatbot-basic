@@ -45,6 +45,7 @@ class PerformanceSchema(BaseModel):
     generation_ms: int
     intent: str
     search_strategy: str
+    rewritten_query: str | None = None
 
 
 class SourceSchema(BaseModel):

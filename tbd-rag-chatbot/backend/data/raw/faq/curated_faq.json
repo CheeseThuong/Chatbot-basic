@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Xin chào",
+    "answer": "Xin chào! Tôi là chatbot trợ lý tuyển sinh chính thức của Trường Đại học Thái Bình Dương (TBD). Tôi có thể giúp gì cho bạn hôm nay?",
+    "source_url": "https://tbd.edu.vn/",
+    "source_title": "Trang chủ - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["xin chào", "chào", "chào bạn", "hello", "hi", "chao", "chao ban", "xin chao"]
+  },
+  {
+    "question": "Học phí của trường như thế nào?",
+    "answer": "Trường Đại học Thái Bình Dương áp dụng mức học phí ổn định cho toàn khóa học, không tăng học phí trong suốt thời gian đào tạo của khóa sinh viên nhập học. Học phí bình quân khoảng 6,8 triệu đồng đến 8,8 triệu đồng/học kỳ tùy theo ngành học. Bạn có thể tra cứu chi tiết mức học phí của từng ngành tại trang tuyển sinh chính thức.",
+    "source_url": "https://tbd.edu.vn/tuyen-sinh/hoc-phi/",
+    "source_title": "Chính sách học phí - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["học phí", "hoc phi", "học phí bao nhiêu", "tiền học", "đóng học phí", "hoc phi bao nhieu"]
+  },
+  {
+    "question": "Trường có những ngành đào tạo nào?",
+    "answer": "Trường Đại học Thái Bình Dương đào tạo các ngành đại học chính quy thuộc nhiều lĩnh vực: Công nghệ thông tin, Quản trị kinh doanh, Luật, Tài chính ngân hàng, Kế toán, Ngôn ngữ Anh, Ngôn ngữ Trung Quốc, Ngôn ngữ Hàn Quốc, Đông phương học, Quản trị dịch vụ du lịch và lữ hành, Thiết kế đồ họa. Vui lòng tham khảo chi tiết tại chuyên trang tuyển sinh.",
+    "source_url": "https://tbd.edu.vn/",
+    "source_title": "Trang chủ - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["ngành học", "ngành đào tạo", "các ngành", "nganh hoc", "nganh dao tao", "truong co nganh gi", "học ngành gì"]
+  },
+  {
+    "question": "Trường có chính sách học bổng tuyển sinh không?",
+    "answer": "Năm 2026, Trường Đại học Thái Bình Dương công bố hơn 400 suất học bổng tuyển sinh với tổng trị giá lên đến hàng tỷ đồng dành cho học sinh THPT xét tuyển vào trường. Các học bổng bao gồm: Học bổng Phát triển tài năng, Học bổng Vượt khó, và Học bổng Khuyến khích học tập. Bạn có thể nộp hồ sơ xét học bổng trực tuyến hoặc liên hệ ban tuyển sinh để biết thêm chi tiết.",
+    "source_url": "https://tbd.edu.vn/tuyen-sinh/hoc-bong-va-ho-tro-tai-chinh/",
+    "source_title": "Học bổng và Hỗ trợ tài chính - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["học bổng", "hoc bong", "xét học bổng", "điều kiện học bổng", "xin học bổng"]
+  },
+  {
+    "question": "Các phương thức xét tuyển của trường là gì?",
+    "answer": "Trường Đại học Thái Bình Dương tuyển sinh đại học hệ chính quy theo 4 phương thức: 1. Xét kết quả học bạ THPT; 2. Xét điểm thi tốt nghiệp THPT 2026; 3. Xét kết quả kỳ thi đánh giá năng lực của ĐHQG TP.HCM; 4. Xét tuyển thẳng theo quy chế của Bộ GD&ĐT và quy định của nhà trường.",
+    "source_url": "https://tbd.edu.vn/tuyen-sinh/thong-tin-xet-tuyen/",
+    "source_title": "Thông tin xét tuyển - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["xét tuyển", "phương thức xét tuyển", "xet tuyen", "phuong thuc xet tuyen", "xét học bạ", "thi đại học"]
+  },
+  {
+    "question": "Làm thế nào để liên hệ với nhà trường?",
+    "answer": "Bạn có thể liên hệ trực tiếp với Phòng Tuyển sinh & Truyền thông Trường Đại học Thái Bình Dương qua: Hotline/Zalo: 0258 3727 747 - 0904 043 943. Địa chỉ: Số 79 Mai Thị Dõng, phường Vĩnh Hải, thành phố Nha Trang, tỉnh Khánh Hòa. Email: tuyensinh@tbd.edu.vn. Hoặc qua fanpage chính thức: fb.com/TruongDaiHocThaiBinhDuong.",
+    "source_url": "https://tbd.edu.vn/sinh-vien/lien-he-dat-lich-hen/",
+    "source_title": "Liên hệ đặt lịch hẹn - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["liên hệ", "sđt", "hotline", "địa chỉ", "lien he", "so dien thoai", "dia chi", "email", "zalo", "phòng tuyển sinh"]
+  },
+  {
+    "question": "Thời gian đào tạo bậc đại học là bao lâu?",
+    "answer": "Chương trình đào tạo đại học chính quy tại Trường Đại học Thái Bình Dương được thiết kế linh hoạt kéo dài từ 3 năm đến 3.5 năm tùy thuộc vào tiến độ học tập của sinh viên (ngoại trừ một số ngành đặc thù có thể kéo dài 4 năm). Sinh viên hoàn thành đủ tín chỉ quy định sẽ được cấp bằng Cử nhân chính quy.",
+    "source_url": "https://tbd.edu.vn/tuyen-sinh/10-ly-do-chon-tbd/",
+    "source_title": "10 lý do chọn TBD - Trường Đại học Thái Bình Dương",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["thời gian đào tạo", "học mấy năm", "bao nhiêu năm", "thoi gian dao tao", "hoc may nam", "bao lau ra truong"]
+  },
+  {
+    "question": "Thông tin về tuyển sinh năm 2026?",
+    "answer": "Để xem thông tin tuyển sinh năm 2026 mới nhất, vui lòng truy cập trang web tuyển sinh chính thức của trường hoặc liên hệ phòng tuyển sinh để nhận được cẩm nang hướng dẫn đầy đủ về chỉ tiêu, tổ hợp môn xét tuyển và thời gian nộp hồ sơ.",
+    "source_url": "https://tuyensinh.tbd.edu.vn/",
+    "source_title": "Chuyên trang tuyển sinh TBD",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["tuyển sinh 2026", "tuyen sinh 2026", "thông tin tuyển sinh", "tuyển sinh năm nay", "nhập học 2026"]
+  }
+]

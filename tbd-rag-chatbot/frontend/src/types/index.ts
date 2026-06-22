@@ -19,7 +19,7 @@ export interface ChatResponse {
   has_context: boolean;
   retrieved_count: number;
   conversation_id: string;
-  answer_type: 'greeting' | 'clarification' | 'faq_direct' | 'rag_generated' | 'fallback' | 'error';
+  answer_type: 'greeting' | 'clarification' | 'faq_direct' | 'rag_generated' | 'faq_local_fallback' | 'local_db_fallback' | 'fallback' | 'error';
   performance: {
     total_ms: number;
     gemini_called: boolean;
@@ -31,6 +31,7 @@ export interface ChatResponse {
     generation_ms: number;
     intent: string;
     search_strategy: string;
+    rewritten_query?: string | null;
   };
 }
 
@@ -43,7 +44,7 @@ export interface ChatMessage {
   has_context?: boolean;
   timestamp: string;
   is_loading?: boolean; // Dung de hien thi trang thai cho
-  answer_type?: 'greeting' | 'clarification' | 'faq_direct' | 'rag_generated' | 'fallback' | 'error';
+  answer_type?: 'greeting' | 'clarification' | 'faq_direct' | 'rag_generated' | 'faq_local_fallback' | 'local_db_fallback' | 'fallback' | 'error';
   performance?: {
     total_ms: number;
     gemini_called: boolean;
@@ -55,6 +56,7 @@ export interface ChatMessage {
     generation_ms: number;
     intent: string;
     search_strategy: string;
+    rewritten_query?: string | null;
   };
 }
 
@@ -89,4 +91,3 @@ export interface ChatRequest {
 export interface IngestUrlsRequest {
   urls: string[];
 }
-

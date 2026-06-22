@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { ChatMessage } from '../types';
 
-// Helper to parse bold (**) and italic (*)
+// Bộ phân tích văn bản: Hỗ trợ định dạng in đậm (**) và in nghiêng (*)
 const renderFormattedText = (text: string) => {
   const parts = text.split(/(\*\*[^*]+\*\*)/g);
   return parts.map((part, idx) => {
@@ -18,7 +18,7 @@ const renderFormattedText = (text: string) => {
   });
 };
 
-// Helper to format paragraphs, headers, and bulleted/numbered lists
+// Định dạng văn bản cho các đoạn văn, tiêu đề và danh sách
 function formatMessageContent(content: string): React.ReactNode {
   const lines = content.split('\n');
   const elements: React.ReactNode[] = [];
@@ -134,11 +134,22 @@ export function MessageBubble({ message, showDebug = false }: MessageBubbleProps
     };
   }, [isLoading]);
 
-  // Dinh dang thoi gian theo kieu Viet Nam
+  // Định dạng thời gian hiển thị theo kiểu Việt Nam
   const timeLabel = new Date(message.timestamp).toLocaleTimeString('vi-VN', {
     hour: '2-digit',
     minute: '2-digit',
   });
+
+  // Kiểm tra điều kiện hiển thị cảnh báo không có context:
+  // Không phải tin nhắn của người dùng, không đang load, has_context là false
+  // Và loại phản hồi không phải là chào hỏi, làm rõ ý định, hoặc báo lỗi trực tiếp
+  const shouldShowNoContextNotice =
+    !isLoading &&
+    !isUser &&
+    message.has_context === false &&
+    message.answer_type !== 'greeting' &&
+    message.answer_type !== 'clarification' &&
+    message.answer_type !== 'error';
 
   return (
     <div className={`message-bubble ${message.role}`}>
@@ -147,7 +158,7 @@ export function MessageBubble({ message, showDebug = false }: MessageBubbleProps
         {isUser ? 'Bạn' : 'TBD Chatbot'}
       </div>
 
-      {/* Noi dung tin nhan hoac hien thi loading */}
+      {/* Nội dung tin nhắn chính hoặc hiệu ứng đang tải */}
       {isLoading ? (
         <div className="loading-bubble-content">
           <span>{loadingStage}</span>
@@ -163,22 +174,24 @@ export function MessageBubble({ message, showDebug = false }: MessageBubbleProps
         </div>
       )}
 
-      {/* Thông báo khi không có context */}
-      {!isLoading && !isUser && message.has_context === false && (
+      {/* Thông báo khi không có context trích dẫn phù hợp */}
+      {shouldShowNoContextNotice && (
         <div className="bubble-no-context">
           Thông tin này chưa có trong cơ sở dữ liệu hiện tại. Chatbot chỉ trả lời từ dữ liệu chính thức đã được nạp.
         </div>
       )}
-
       {/* Hiển thị chi tiết hiệu năng trong chế độ debug */}
       {showDebug && !isLoading && !isUser && message.performance && (
         <div className="bubble-perf-details">
           <div className="bubble-perf-title">Đo lường hiệu năng (Debug)</div>
-          <div style={{ marginBottom: '4px', borderBottom: '1px solid #334155', paddingBottom: '4px' }}>
+          <div className="perf-header-line">
             <strong>API URL:</strong> http://localhost:8001/api/chat<br />
             <strong>Loại câu trả lời:</strong> {message.answer_type}
           </div>
           <div>Ý định câu hỏi (Intent): {message.performance.intent}</div>
+          {message.performance.rewrite_called && message.performance.rewritten_query && (
+            <div style={{ color: '#ffb703', fontWeight: 'bold' }}>Câu hỏi đã viết lại: "{message.performance.rewritten_query}"</div>
+          )}
           <div>Chiến lược tìm kiếm: {message.performance.search_strategy}</div>
           <div>Tổng thời gian: {message.performance.total_ms}ms</div>
           <div>Khớp Cache: {message.performance.cache_hit ? 'Có' : 'Không'}</div>
@@ -186,7 +199,7 @@ export function MessageBubble({ message, showDebug = false }: MessageBubbleProps
           <div>Viết lại câu hỏi: {message.performance.rewrite_called ? 'Có' : 'Không'}</div>
           <div>Gọi Gemini: {message.performance.gemini_called ? 'Có' : 'Không'}</div>
           {message.performance.gemini_called && (
-            <div style={{ marginTop: '4px', borderTop: '1px dashed #334155', paddingTop: '4px' }}>
+            <div className="perf-details-gemini">
               - Nhúng: {message.performance.embedding_ms}ms<br />
               - Tìm kiếm Vector: {message.performance.vector_search_ms}ms<br />
               - Sinh câu trả lời: {message.performance.generation_ms}ms
@@ -195,7 +208,7 @@ export function MessageBubble({ message, showDebug = false }: MessageBubbleProps
         </div>
       )}
 
-      {/* Thoi gian gui */}
+      {/* Thời gian gửi */}
       {!isLoading && (
         <div className="bubble-meta">{timeLabel}</div>
       )}

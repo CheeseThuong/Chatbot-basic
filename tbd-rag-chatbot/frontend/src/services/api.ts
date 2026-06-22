@@ -12,6 +12,7 @@ import type {
 
 // Base URL - Doc tu env config, mac dinh localhost:8001 de phu hop voi moi truong standardized
 const API_BASE = (import.meta.env.VITE_API_URL || 'http://localhost:8001') + '/api';
+const CHAT_TIMEOUT_MS = 60000;
 
 /** Custom fetch with timeout wrapper */
 async function fetchWithTimeout(resource: string, options: RequestInit & { timeout?: number } = {}): Promise<Response> {
@@ -70,7 +71,7 @@ export async function sendMessage(
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body),
-    timeout: 20000,
+    timeout: CHAT_TIMEOUT_MS,
   });
 
   return handleResponse<ChatResponse>(response);

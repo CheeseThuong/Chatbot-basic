@@ -32,6 +32,11 @@ async def lifespan(app: FastAPI):
         initialize_directories()
         validate_settings(settings)
         gemini_ok = True
+        
+        # Xóa cache phản hồi khi khởi chạy backend
+        from app.rag_pipeline import response_cache
+        response_cache.clear()
+        logger.info("Đã xóa bộ nhớ đệm (response cache) thành công.")
     except RuntimeError as e:
         logger.warning("CANH BAO CAU HINH: %s. Backend se chay o che do DEGRADED.", str(e))
         gemini_ok = False

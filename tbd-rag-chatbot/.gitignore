@@ -7,6 +7,10 @@ backend/chroma_db/
 
 # Du lieu thu va tai lieu thu
 backend/data/raw/
+!backend/data/raw/
+backend/data/raw/*
+!backend/data/raw/faq/
+!backend/data/raw/faq/*.json
 
 # Log files
 backend/logs/

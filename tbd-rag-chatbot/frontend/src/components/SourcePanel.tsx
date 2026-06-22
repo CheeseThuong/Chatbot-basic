@@ -73,10 +73,11 @@ export function SourcePanel({ sources, isAdminMode = false }: SourcePanelProps) 
                 <p className="source-item-snippet">{source.snippet}</p>
               )}
 
-              {/* Hien thi duong dan local chi trong admin/debug mode */}
-              {isAdminMode && source.local_path && (
-                <div className="source-item-debug-path">
-                  Đường dẫn cục bộ: {source.local_path}
+              {/* Hien thi duong dan local va distance chi trong admin/debug mode */}
+              {isAdminMode && (
+                <div className="source-item-debug-path" style={{ marginTop: '4px', fontSize: '0.8rem', color: '#ffb703' }}>
+                  {source.local_path && <span>Đường dẫn cục bộ: {source.local_path} | </span>}
+                  <span>Khoảng cách vector (Distance): {source.distance !== undefined ? source.distance.toFixed(4) : 'N/A'}</span>
                 </div>
               )}
             </div>

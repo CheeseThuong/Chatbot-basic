@@ -194,7 +194,7 @@ export function AdminPage() {
     <div className="admin-layout">
       {/* Cảnh báo sử dụng nội bộ */}
       <div className="admin-warning">
-        <strong>CẢNH BÁO: TRANG QUẢN TRỊ - CHỈ SỬ DỤNG NỘI BỘ</strong>
+        <strong>Trang quản trị chỉ dùng nội bộ. Không triển khai công khai nếu chưa có xác thực.</strong>
         Trang này cho phép đồng bộ thông tin website và nạp dữ liệu cục bộ vào CSDL Vector ChromaDB. Mọi thay đổi dữ liệu sẽ ảnh hưởng trực tiếp đến câu trả lời của chatbot tuyển sinh.
       </div>
 
@@ -210,15 +210,15 @@ export function AdminPage() {
           </button>
           
           {testError && (
-            <div className="ingest-result error" style={{ marginTop: '12px' }}>
+            <div className="ingest-result error admin-margin-top-12">
               {testError}
             </div>
           )}
           
           {testResult && (
-            <div className="ingest-result success" style={{ marginTop: '12px' }}>
+            <div className="ingest-result success admin-margin-top-12">
               <strong>Kết nối thành công! Kết quả JSON:</strong>
-              <pre style={{ margin: '8px 0 0 0', background: 'var(--color-bg-secondary)', padding: '10px', borderRadius: '4px', overflowX: 'auto', fontSize: '12px', color: 'var(--color-text)' }}>
+              <pre className="admin-pre">
                 {JSON.stringify(testResult, null, 2)}
               </pre>
             </div>
@@ -258,15 +258,15 @@ export function AdminPage() {
                 </span>
               </div>
               {syncStatus.failed_urls && syncStatus.failed_urls.length > 0 && (
-                <div style={{ marginTop: '8px' }}>
-                  <div style={{ color: 'var(--color-error)', fontWeight: 'bold', fontSize: '12px', marginBottom: '4px' }}>
+                <div className="admin-failed-urls-container">
+                  <div className="admin-failed-urls-title">
                     Danh sách URL lỗi ({syncStatus.failed_urls.length}):
                   </div>
-                  <div style={{ maxHeight: '100px', overflowY: 'auto', background: '#FEE2E2', border: '1px solid #FCA5A5', padding: '8px', borderRadius: '4px', fontSize: '12px' }}>
+                  <div className="admin-failed-urls-list">
                     {syncStatus.failed_urls.map((f: any, idx: number) => (
-                      <div key={idx} style={{ marginBottom: '4px', borderBottom: '1px solid #FECACA', paddingBottom: '2px' }}>
-                        <a href={f.url} target="_blank" rel="noreferrer" style={{ color: '#B91C1C', textDecoration: 'none' }}>{f.url}</a>
-                        <div style={{ color: '#991B1B', fontSize: '11px' }}>Lỗi: {f.error}</div>
+                      <div key={idx} className="admin-failed-url-item">
+                        <a href={f.url} target="_blank" rel="noreferrer" className="admin-failed-url-link">{f.url}</a>
+                        <div className="admin-failed-url-error">Lỗi: {f.error}</div>
                       </div>
                     ))}
                   </div>
@@ -288,18 +288,18 @@ export function AdminPage() {
           <h3>Đồng Bộ Hóa Website TBD</h3>
           <p>Tải nội dung trang tuyển sinh chính thức về các file JSON/MD cục bộ.</p>
         </div>
-        <div className="admin-section-body" style={{ gap: '20px' }}>
+        <div className="admin-section-body">
           {/* Seed URLs sync */}
-          <div style={{ borderBottom: '1px solid var(--color-border)', paddingBottom: '20px' }}>
-            <h4 style={{ fontSize: '14px', fontWeight: 'bold', marginBottom: '8px', color: 'var(--color-primary)' }}>
+          <div className="admin-sync-sub-section">
+            <h4 className="admin-sub-section-title">
               Đồng bộ Toàn bộ Seed URLs
             </h4>
-            <p style={{ fontSize: '13px', color: 'var(--color-text-muted)', marginBottom: '12px' }}>
+            <p className="admin-sub-section-desc">
               Tải lại toàn bộ 10 URL trang tuyển sinh hạt giống chính thức của TBD để làm mới tệp tin cục bộ.
             </p>
-            {syncSeedError && <div className="ingest-result error" style={{ marginBottom: '12px' }}>{syncSeedError}</div>}
+            {syncSeedError && <div className="ingest-result error admin-margin-bottom-12">{syncSeedError}</div>}
             {syncSeedResult && (
-              <div className="ingest-result success" style={{ marginBottom: '12px' }}>
+              <div className="ingest-result success admin-margin-bottom-12">
                 Đồng bộ Seed URLs hoàn tất. Thành công: {syncSeedResult.successful_urls}/{syncSeedResult.total_urls} trang.
               </div>
             )}
@@ -309,18 +309,17 @@ export function AdminPage() {
           </div>
 
           {/* Single URL sync */}
-          <div>
-            <h4 style={{ fontSize: '14px', fontWeight: 'bold', marginBottom: '8px', color: 'var(--color-primary)' }}>
+          <div className="admin-sync-sub-section">
+            <h4 className="admin-sub-section-title">
               Đồng bộ 1 URL đơn lẻ
             </h4>
-            <p style={{ fontSize: '13px', color: 'var(--color-text-muted)', marginBottom: '12px' }}>
+            <p className="admin-sub-section-desc">
               Đồng bộ một URL cụ thể thuộc tên miền tbd.edu.vn hoặc tuyensinh.tbd.edu.vn.
             </p>
-            <div style={{ display: 'flex', gap: '12px', marginBottom: '12px' }}>
+            <div className="admin-input-group">
               <input
                 type="text"
                 className="chat-input"
-                style={{ minHeight: '40px', padding: '8px 12px', fontSize: '14px' }}
                 placeholder="https://tbd.edu.vn/tuyen-sinh/hoc-phi/"
                 value={singleUrlInput}
                 onChange={(e) => setSingleUrlInput(e.target.value)}
@@ -350,25 +349,25 @@ export function AdminPage() {
           </p>
         </div>
         <div className="admin-section-body">
-          <label style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', cursor: 'pointer', marginBottom: '8px', userSelect: 'none' }}>
+          <label className="admin-checkbox-label">
             <input
               type="checkbox"
               checked={ingestRebuild}
               onChange={(e) => setIngestRebuild(e.target.checked)}
               disabled={ingestLoading}
-              style={{ width: '16px', height: '16px', cursor: 'pointer' }}
+              className="admin-checkbox"
             />
-            <span style={{ fontSize: '14px', fontWeight: '600' }}>
+            <span className="admin-checkbox-text">
               Chế độ Rebuild (Xóa toàn bộ dữ liệu CSDL cũ trước khi nạp mới)
             </span>
           </label>
-          <p style={{ fontSize: '12px', color: 'var(--color-text-muted)', marginTop: '-6px', marginBottom: '12px', marginLeft: '24px' }}>
+          <p className="admin-checkbox-hint">
             * Nếu bỏ tích, hệ thống sẽ chạy ở chế độ <strong>Incremental</strong> (Chỉ thêm các phân mảnh mới hoặc phân mảnh có nội dung thay đổi dựa trên mã băm).
           </p>
 
-          {ingestError && <div className="ingest-result error" style={{ marginBottom: '12px' }}>{ingestError}</div>}
+          {ingestError && <div className="ingest-result error admin-margin-bottom-12">{ingestError}</div>}
           {ingestResult && (
-            <div className="ingest-result success" style={{ marginBottom: '12px' }}>
+            <div className="ingest-result success admin-margin-bottom-12">
               <div>{ingestResult.message}</div>
               <div className="ingest-result-stats">
                 <span className="ingest-stat">Thêm mới: {ingestResult.added}</span>

@@ -1,5 +1,5 @@
-// Panel chat chinh: danh sach tin nhan, o nhap, nut gui
-// Quan ly conversation_id de duy tri lich su hoi thoai
+// Panel chat chính: danh sách tin nhắn, ô nhập, nút gửi
+// Quản lý conversation_id để duy trì lịch sử hội thoại
 
 import {
   useCallback,
@@ -36,7 +36,7 @@ export function ChatPanel({
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
 
-  // Xu ly cau hoi dang cho tu SuggestedQuestions (truyen qua App.tsx)
+  // Xử lý câu hỏi đang chờ từ SuggestedQuestions (truyền qua App.tsx)
   useEffect(() => {
     if (pendingQuestion) {
       handleSend(pendingQuestion);
@@ -45,12 +45,12 @@ export function ChatPanel({
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pendingQuestion]);
 
-  // Tu dong cuon xuong cuoi khi co tin nhan moi
+  // Tự động cuộn xuống cuối khi có tin nhắn mới
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages]);
 
-  // Xu ly gui cau hoi
+  // Xử lý gửi câu hỏi
   const handleSend = useCallback(
     async (questionText?: string) => {
       const question = (questionText ?? input).trim();
@@ -59,7 +59,7 @@ export function ChatPanel({
       setInput('');
       setError(null);
 
-      // Tao tin nhan cua nguoi dung
+      // Tạo tin nhắn của người dùng
       const userMessage: ChatMessage = {
         id: `user-${Date.now()}`,
         role: 'user',
@@ -67,7 +67,7 @@ export function ChatPanel({
         timestamp: new Date().toISOString(),
       };
 
-      // Tao tin nhan loading cua tro ly
+      // Tạo tin nhắn loading của trợ lý
       const loadingId = `loading-${Date.now()}`;
       const loadingMessage: ChatMessage = {
         id: loadingId,
@@ -81,18 +81,18 @@ export function ChatPanel({
       setIsLoading(true);
 
       try {
-        // Gui cau hoi kem conversation_id (neu da co)
+        // Gửi câu hỏi kèm conversation_id (nếu đã có)
         const response = await sendMessage(question, conversationId);
 
-        // Cap nhat conversation_id tu response
+        // Cập nhật conversation_id từ response
         if (response.conversation_id) {
           setConversationId(response.conversation_id);
         }
 
-        // Cap nhat panel nguon trich dan
+        // Cập nhật panel nguồn trích dẫn
         onSourcesUpdate(response.sources);
 
-        // Thay the loading bubble bang cau tra loi thuc su
+        // Thay thế loading bubble bằng câu trả lời thực sự
         const assistantMessage: ChatMessage = {
           id: `assistant-${Date.now()}`,
           role: 'assistant',
@@ -119,7 +119,7 @@ export function ChatPanel({
 
         setError(errorMsg);
 
-        // Hien thi loi trong bubble thay vi loading
+        // Hiển thị lỗi trong bubble thay vì loading
         const errorMessage: ChatMessage = {
           id: `error-${Date.now()}`,
           role: 'assistant',
@@ -149,7 +149,7 @@ export function ChatPanel({
     }
   };
 
-  // Bat dau cuoc hoi thoai moi
+  // Bắt đầu cuộc hội thoại mới
   const handleNewConversation = () => {
     setMessages([]);
     setConversationId(undefined);
@@ -162,7 +162,7 @@ export function ChatPanel({
 
   return (
     <div className="chat-panel">
-      {/* Danh sach tin nhan */}
+      {/* Danh sách tin nhắn */}
       <div className="chat-messages">
         {isEmpty ? (
           <div className="chat-empty-state">
@@ -172,7 +172,7 @@ export function ChatPanel({
               Chào bạn! Tôi là chatbot chính thức hỗ trợ tuyển sinh của Trường Đại học Thái Bình Dương.
               Bạn có thể hỏi tôi về các ngành học, học phí, chính sách học bổng, phương thức xét tuyển hoặc thông tin liên hệ tuyển sinh của trường.
             </p>
-            <p style={{ fontSize: '13px', color: 'var(--color-text-light)' }}>
+            <p className="input-hint">
               Chọn câu hỏi gợi ý bên phải hoặc nhập câu hỏi của bạn bên dưới.
             </p>
           </div>
@@ -184,10 +184,10 @@ export function ChatPanel({
         <div ref={messagesEndRef} />
       </div>
 
-      {/* Thanh nhap lieu */}
+      {/* Thanh nhập liệu */}
       <div className="chat-input-area">
         {error && (
-          <div className="ingest-result error" style={{ padding: '8px 12px', fontSize: '12px' }}>
+          <div className="ingest-result error chat-error-banner">
             {error}
           </div>
         )}
@@ -209,14 +209,14 @@ export function ChatPanel({
             onClick={() => handleSend()}
             disabled={!input.trim() || isLoading}
             type="button"
-            aria-label="Gui cau hoi"
+            aria-label="Gửi câu hỏi"
           >
             {isLoading ? 'Đang gửi...' : 'Gửi'}
           </button>
         </div>
 
         <div className="chat-input-actions">
-          <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>
+          <div className="chat-actions-left">
             <button
               className="btn-new-conversation"
               onClick={handleNewConversation}
@@ -225,15 +225,15 @@ export function ChatPanel({
             >
               Cuộc trò chuyện mới
             </button>
-            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', cursor: 'pointer', userSelect: 'none' }}>
+            <label className="chat-debug-label">
               <input
                 type="checkbox"
                 checked={showDebug}
                 onChange={(e) => onShowDebugChange?.(e.target.checked)}
-                style={{ cursor: 'pointer' }}
+                className="chat-debug-checkbox"
                 disabled={isLoading}
               />
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '12px' }}>Chế độ Debug</span>
+              <span className="chat-debug-text">Chế độ Debug</span>
             </label>
           </div>
           <span className="input-hint">

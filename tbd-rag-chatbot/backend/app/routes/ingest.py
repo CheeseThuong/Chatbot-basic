@@ -94,6 +94,7 @@ async def ingest_urls(request: IngestUrlsRequest) -> IngestResult:
     # Them vao ChromaDB (co duplicate prevention)
     stats = add_documents(chunks)
     stats["failed"] = stats.get("failed", 0) + failed_count
+    _clear_response_cache_safely("ingest urls")
 
     message = (
         f"Đã xử lý {len(request.urls)} URL: "
@@ -197,6 +198,7 @@ async def ingest_files(files: list[UploadFile] = File(...)) -> IngestResult:
     stats = add_documents(chunks, rebuild=False)
     stats["failed"] = stats.get("failed", 0) + failed_count
     stats["skipped"] = stats.get("skipped", 0) + skipped_count
+    _clear_response_cache_safely("ingest files")
 
     message = (
         f"Đã xử lý {len(files)} file: "
@@ -262,6 +264,20 @@ async def sync_status():
         return website_sync_service.get_sync_status()
     except Exception as e:
         logger.error("Loi khi lay status dong bo: %s", str(e))
+        raise HTTPException(status_code=500, detail=str(e))
+
+@router.post("/admin/cache/clear")
+async def clear_response_cache():
+    """
+    Xoa response cache de tranh tra lai cau tra loi cu sau khi cap nhat du lieu.
+    """
+    try:
+        from app.rag_pipeline import response_cache
+        response_cache.clear()
+        logger.info("Da xoa response cache theo yeu cau admin")
+        return {"status": "success", "message": "Đã xóa response cache."}
+    except Exception as e:
+        logger.error("Loi khi xoa response cache: %s", str(e))
         raise HTTPException(status_code=500, detail=str(e))
 
 @router.post("/ingest/local", response_model=IngestResult)
@@ -343,6 +359,8 @@ async def ingest_local(request: IngestLocalRequest = IngestLocalRequest(rebuild=
     stats = add_documents(chunks, rebuild=request.rebuild)
     stats["failed"] = stats.get("failed", 0) + failed_count
 
+    _clear_response_cache_safely("ingest local")
+
     mode_label = "Rebuild" if request.rebuild else "Incremental"
     message = (
         f"Nạp dữ liệu local ({mode_label}) hoàn tất: "
@@ -368,3 +386,13 @@ async def rebuild_index() -> IngestResult:
     """
     logger.info("Endpoint rebuild duoc goi (redirect den ingest_local)")
     return await ingest_local(IngestLocalRequest(rebuild=True))
+
+
+def _clear_response_cache_safely(reason: str) -> None:
+    """Xoa response cache sau cac tac vu lam thay doi nguon du lieu."""
+    try:
+        from app.rag_pipeline import response_cache
+        response_cache.clear()
+        logger.info("Da xoa response cache sau %s", reason)
+    except Exception as e:
+        logger.warning("Khong the xoa response cache sau %s: %s", reason, str(e))

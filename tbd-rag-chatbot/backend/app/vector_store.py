@@ -14,6 +14,7 @@ Uu tiem duplicate prevention:
 """
 
 import logging
+import time
 from typing import Optional
 
 # pyrefly: ignore [missing-import]
@@ -177,7 +178,7 @@ def add_documents(chunks: list[dict], rebuild: bool = False) -> dict:
     return stats
 
 
-def query_similar(question_text: str, n_results: int = None) -> list[dict]:
+def query_similar_with_metrics(question_text: str, n_results: int = None) -> tuple[list[dict], dict]:
     """
     Truy xuat cac chunk tuong tu voi cau hoi nguoi dung.
     Su dung embed_query() (RETRIEVAL_QUERY) de nhu kieu phuc vu tim kiem.
@@ -187,9 +188,10 @@ def query_similar(question_text: str, n_results: int = None) -> list[dict]:
         n_results: So luong chunk toi da tra ve (mac dinh: TOP_K_RESULTS)
 
     Returns:
-        Danh sach dict chua: content, metadata, distance
+        Tuple gom danh sach chunk va metrics thoi gian embedding/vector search.
         Tra ve list rong neu collection trong hoac khong tim thay ket qua
     """
+    metrics = {"embedding_ms": 0, "vector_search_ms": 0}
     if n_results is None:
         n_results = settings.TOP_K_RESULTS
 
@@ -199,21 +201,25 @@ def query_similar(question_text: str, n_results: int = None) -> list[dict]:
     count = collection.count()
     if count == 0:
         logger.warning("Vector database dang trong - chua co du lieu nao duoc ingest")
-        return []
+        return [], metrics
 
     try:
         # Nhung cau hoi voi RETRIEVAL_QUERY task type
+        embed_start = time.perf_counter()
         query_embedding = embed_query(question_text)
+        metrics["embedding_ms"] = int((time.perf_counter() - embed_start) * 1000)
 
         # Truy xuat tu ChromaDB
+        search_start = time.perf_counter()
         results = collection.query(
             query_embeddings=[query_embedding],
             n_results=min(n_results, count),  # Khong query nhieu hon so luong co
             include=["documents", "metadatas", "distances"],
         )
+        metrics["vector_search_ms"] = int((time.perf_counter() - search_start) * 1000)
 
         if not results or not results.get("ids") or not results["ids"][0]:
-            return []
+            return [], metrics
 
         # Dinh dang ket qua
         chunks = []
@@ -225,11 +231,19 @@ def query_similar(question_text: str, n_results: int = None) -> list[dict]:
                 "chunk_id": doc_id,
             })
 
-        return chunks
+        return chunks, metrics
 
     except Exception as e:
         logger.error("Loi khi truy xuat ChromaDB: %s", str(e))
-        return []
+        return [], metrics
+
+
+def query_similar(question_text: str, n_results: int = None) -> list[dict]:
+    """
+    Backward-compatible wrapper cho cac noi goi cu.
+    """
+    chunks, _ = query_similar_with_metrics(question_text, n_results)
+    return chunks
 
 
 def clear_collection() -> None:

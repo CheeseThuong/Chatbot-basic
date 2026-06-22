@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Ban giám hiệu và một số nhân sự phụ trách của Trường Đại học Thái Bình Dương gồm những ai?",
+    "answer": "**Ban giám hiệu**\n- NGND.PGS.TS. Hồ Thanh Phong - Hiệu trưởng Trường Đại học Thái Bình Dương, nhiệm kỳ 2025-2030\n\n**Khoa Công nghệ thông tin và Bán dẫn**\n- TS. Nguyễn Trùng Lập - Trưởng khoa\n- ThS. Nguyễn Đăng Bắc - Phó trưởng khoa\n- Nguyễn Thị Thùy Linh - Thư ký khoa\n\n**Khoa Ngôn ngữ và Văn hóa**\n- TS. Trương Anh Tuấn - Trưởng khoa\n- ThS. Nguyễn Thuận Tuyết Sương - Phó trưởng khoa, Trưởng bộ môn Ngôn ngữ Anh\n- GS. Park Jong Ryul - Chủ tịch sáng lập Trung tâm Hàn Quốc học\n- ThS. Nguyễn Thị Thu Hà - Phó trưởng bộ môn Tiếng Trung\n- Trần Quốc Tuấn - Thư ký khoa\n\n**Khoa Du lịch**\n- ThS. Võ Trần Hải Linh - Phó trưởng khoa phụ trách\n- Nguyễn Thị Thùy Linh - Thư ký khoa\n\n**Khoa Kinh tế và Quản trị**\n- Nguyễn Bá Hùng - Trưởng khoa\n- Phạm Mỹ Linh - Thư ký khoa\n\n**Khoa Luật và Quản lý Nhà nước**\n- ThS. Lê Anh Vân - Phó trưởng khoa phụ trách\n- Phạm Mỹ Linh - Thư ký khoa\n\n**Khoa Thiết kế và Truyền thông**\n- Huỳnh Thanh Trang - Trưởng khoa\n- Đinh Thị Nga - Thư ký khoa",
+    "source_url": "https://tbd.edu.vn/lien-he-dat-lich-hen/",
+    "source_title": "Thông tin liên hệ - Đặt lịch hẹn",
+    "last_verified": "2026-06-01T00:00:00Z",
+    "confidence": "high",
+    "keywords": ["ban giám hiệu", "ban giam hieu", "hiệu trưởng", "hieu truong", "chức vụ", "chuc vu", "trưởng khoa", "truong khoa", "phó trưởng khoa", "pho truong khoa", "thư ký khoa", "thu ky khoa", "nhân sự phụ trách", "nhan su phu trach"],
+    "people": [
+      {"name": "Hồ Thanh Phong", "display_name": "NGND.PGS.TS. Hồ Thanh Phong", "role": "Hiệu trưởng", "unit": "Ban giám hiệu Trường Đại học Thái Bình Dương", "term": "nhiệm kỳ 2025-2030"},
+      {"name": "Nguyễn Trùng Lập", "display_name": "TS. Nguyễn Trùng Lập", "role": "Trưởng khoa", "unit": "Khoa Công nghệ thông tin và Bán dẫn", "email": "lap.nt@tbd.edu.vn"},
+      {"name": "Nguyễn Đăng Bắc", "display_name": "ThS. Nguyễn Đăng Bắc", "role": "Phó trưởng khoa", "unit": "Khoa Công nghệ thông tin và Bán dẫn", "email": "bac.nd@tbd.edu.vn"},
+      {"name": "Nguyễn Thị Thùy Linh", "display_name": "Nguyễn Thị Thùy Linh", "role": "Thư ký khoa", "unit": "Khoa Công nghệ thông tin và Bán dẫn", "phone": "0336249832", "email": "linh.ntt@tbd.edu.vn"},
+      {"name": "Trương Anh Tuấn", "display_name": "TS. Trương Anh Tuấn", "role": "Trưởng khoa", "unit": "Khoa Ngôn ngữ và Văn hóa", "email": "tuan1.ta@tbd.edu.vn"},
+      {"name": "Nguyễn Thuận Tuyết Sương", "display_name": "ThS. Nguyễn Thuận Tuyết Sương", "role": "Phó trưởng khoa, Trưởng bộ môn Ngôn ngữ Anh", "unit": "Khoa Ngôn ngữ và Văn hóa", "email": "suong.ntt@tbd.edu.vn"},
+      {"name": "Park Jong Ryul", "display_name": "GS. Park Jong Ryul", "role": "Chủ tịch sáng lập Trung tâm Hàn Quốc học", "unit": "Khoa Ngôn ngữ và Văn hóa"},
+      {"name": "Nguyễn Thị Thu Hà", "display_name": "ThS. Nguyễn Thị Thu Hà", "role": "Phó trưởng bộ môn Tiếng Trung", "unit": "Khoa Ngôn ngữ và Văn hóa"},
+      {"name": "Trần Quốc Tuấn", "display_name": "Trần Quốc Tuấn", "role": "Thư ký khoa", "unit": "Khoa Ngôn ngữ và Văn hóa"},
+      {"name": "Võ Trần Hải Linh", "display_name": "ThS. Võ Trần Hải Linh", "role": "Phó trưởng khoa phụ trách", "unit": "Khoa Du lịch", "email": "linh.vth@tbd.edu.vn"},
+      {"name": "Nguyễn Thị Thùy Linh", "display_name": "Nguyễn Thị Thùy Linh", "role": "Thư ký khoa", "unit": "Khoa Du lịch", "phone": "0336249832", "email": "linh.ntt@tbd.edu.vn"},
+      {"name": "Nguyễn Bá Hùng", "display_name": "Nguyễn Bá Hùng", "role": "Trưởng khoa", "unit": "Khoa Kinh tế và Quản trị", "email": "hung.nb@tbd.edu.vn"},
+      {"name": "Phạm Mỹ Linh", "display_name": "Phạm Mỹ Linh", "role": "Thư ký khoa", "unit": "Khoa Kinh tế và Quản trị", "phone": "0792073400", "email": "linh.pm@tbd.edu.vn"},
+      {"name": "Lê Anh Vân", "display_name": "ThS. Lê Anh Vân", "role": "Phó trưởng khoa phụ trách", "unit": "Khoa Luật và Quản lý Nhà nước", "email": "van.la@tbd.edu.vn"},
+      {"name": "Phạm Mỹ Linh", "display_name": "Phạm Mỹ Linh", "role": "Thư ký khoa", "unit": "Khoa Luật và Quản lý Nhà nước", "phone": "0792073400", "email": "linh.pm@tbd.edu.vn"},
+      {"name": "Huỳnh Thanh Trang", "display_name": "Huỳnh Thanh Trang", "role": "Trưởng khoa", "unit": "Khoa Thiết kế và Truyền thông", "email": "trang.ht@tbd.edu.vn"},
+      {"name": "Đinh Thị Nga", "display_name": "Đinh Thị Nga", "role": "Thư ký khoa", "unit": "Khoa Thiết kế và Truyền thông", "email": "nga.dt@tbd.edu.vn"}
+    ]
+  }
+]

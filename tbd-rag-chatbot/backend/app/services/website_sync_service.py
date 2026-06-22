@@ -24,13 +24,17 @@ logger = logging.getLogger(__name__)
 def get_url_slug(url: str) -> str:
     """Tạo slug an toàn từ URL để làm tên file."""
     parsed = urlparse(url)
+    host = parsed.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
     path = parsed.path.strip("/")
     if not path:
         slug = "index"
     else:
         slug = re.sub(r"[^a-zA-Z0-9_\-]", "_", path)
-    if "tuyensinh" in parsed.netloc:
-        slug = f"tuyensinh_{slug}"
+    if host != "tbd.edu.vn":
+        host_prefix = host.replace(".tbd.edu.vn", "").replace(".", "_")
+        slug = f"{host_prefix}_{slug}"
     return slug
 
 class WebsiteSyncService:

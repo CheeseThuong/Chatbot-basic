@@ -29,6 +29,12 @@ class Settings(BaseSettings):
     # Model ID cho viec sinh cau tra loi
     GEMINI_MODEL_ID: str = "gemini-2.5-flash"
 
+    # Gioi han sinh cau tra loi de tranh bi cat ngang giua cau
+    GEMINI_MAX_OUTPUT_TOKENS: int = 4096
+
+    # Timeout cho buoc sinh cau tra loi bang Gemini (don vi: giay)
+    GEMINI_GENERATION_TIMEOUT_SECONDS: float = 30.0
+
     # Model ID cho viec nhung van ban (embedding)
     GEMINI_EMBED_MODEL: str = "gemini-embedding-001"
 

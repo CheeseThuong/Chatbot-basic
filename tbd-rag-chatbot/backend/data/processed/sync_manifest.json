@@ -5,7 +5,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_hoc-phi.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_hoc-phi.md",
-    "last_fetched_at": "2026-06-01T11:26:27.013719+00:00",
+    "last_fetched_at": "2026-06-17T12:11:01.168671+00:00",
     "content_hash": "23b42a494cebb1ae74a8ce63bd25ea24d404df42e6b3aeb9d35fd643cfc16d38",
     "error": null
   },
@@ -15,8 +15,8 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\index.json",
     "local_markdown": "data\\raw\\web_pages\\index.md",
-    "last_fetched_at": "2026-06-01T11:26:25.419660+00:00",
-    "content_hash": "99427eed1f2ab83c846f0c575f63877e4eec08e19c4200d80332e5564d112bb2",
+    "last_fetched_at": "2026-06-17T12:10:54.385799+00:00",
+    "content_hash": "9ec88279168e1223bf6391013cd1815b32bedd15fc35c472de23403312045f53",
     "error": null
   },
   {
@@ -25,7 +25,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_hoi-dap.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_hoi-dap.md",
-    "last_fetched_at": "2026-06-01T11:26:28.535574+00:00",
+    "last_fetched_at": "2026-06-17T12:11:03.219328+00:00",
     "content_hash": "db91baba9ad0d4970ad13ad87d26cff16d5beebd7cfd9bbfee96c583505ab155",
     "error": null
   },
@@ -35,7 +35,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_hoc-bong-va-ho-tro-tai-chinh.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_hoc-bong-va-ho-tro-tai-chinh.md",
-    "last_fetched_at": "2026-06-01T11:26:30.072471+00:00",
+    "last_fetched_at": "2026-06-17T12:11:05.416991+00:00",
     "content_hash": "b0126fe96b11994513a94b8b37dae585dcd79ad82b6d862708ba710fff53a06f",
     "error": null
   },
@@ -45,7 +45,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_thong-tin-xet-tuyen.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_thong-tin-xet-tuyen.md",
-    "last_fetched_at": "2026-06-01T11:26:31.517473+00:00",
+    "last_fetched_at": "2026-06-17T12:11:07.411294+00:00",
     "content_hash": "be2b574d6430521e84d10137f91ce82d2dd390e3a12160ff5e0abc5b95400de6",
     "error": null
   },
@@ -55,7 +55,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyen-sinh_10-ly-do-chon-tbd.json",
     "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_10-ly-do-chon-tbd.md",
-    "last_fetched_at": "2026-06-01T11:26:32.853842+00:00",
+    "last_fetched_at": "2026-06-17T12:11:09.300522+00:00",
     "content_hash": "5b9c8fa43a58497559d9c9ad729e04b197e84117965a3e5c4ef075573ec3b8c7",
     "error": null
   },
@@ -65,7 +65,7 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\sinh-vien_lien-he-dat-lich-hen.json",
     "local_markdown": "data\\raw\\web_pages\\sinh-vien_lien-he-dat-lich-hen.md",
-    "last_fetched_at": "2026-06-01T11:26:34.296631+00:00",
+    "last_fetched_at": "2026-06-17T12:12:01.048701+00:00",
     "content_hash": "a60ebaa2e553416aab6bcef48f5222c8e65a9020d40d0c6d8034d2edba30577f",
     "error": null
   },
@@ -95,8 +95,398 @@
     "status": "success",
     "local_json": "data\\raw\\web_pages\\tuyensinh_index.json",
     "local_markdown": "data\\raw\\web_pages\\tuyensinh_index.md",
-    "last_fetched_at": "2026-06-01T11:26:38.838634+00:00",
-    "content_hash": "197a150637a06a3bf8a108c2005ec539b90f8906fead5f6f12cb00999117f0bf",
+    "last_fetched_at": "2026-06-17T12:10:59.363093+00:00",
+    "content_hash": "61e9118f5616e54d2ca3acd62c7752550b48c7678082ed774c009ef62c40c0ad",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/doi-ngu-giang-vien/",
+    "title": "Đội ngũ Giảng viên - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\doi-ngu-giang-vien.json",
+    "local_markdown": "data\\raw\\web_pages\\doi-ngu-giang-vien.md",
+    "last_fetched_at": "2026-06-17T12:10:57.172639+00:00",
+    "content_hash": "de956379ea98c58cc6f87291d0ac3882a394e753742cfb5b7dd5be41f6a04d3a",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/tuyen-sinh/chon-nganh-hoc/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/tuyen-sinh/huong-dan-nhap-hoc/",
+    "title": "Hướng dẫn nhập học - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\tuyen-sinh_huong-dan-nhap-hoc.json",
+    "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_huong-dan-nhap-hoc.md",
+    "last_fetched_at": "2026-06-17T12:11:12.503296+00:00",
+    "content_hash": "9fddadcb6cebb512d9a912845333d8d107b3bcb85556ff604172fac77ac6ec69",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/tuyen-sinh/de-an-tuyen-sinh/",
+    "title": "Đề án Tuyển sinh - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\tuyen-sinh_de-an-tuyen-sinh.json",
+    "local_markdown": "data\\raw\\web_pages\\tuyen-sinh_de-an-tuyen-sinh.md",
+    "last_fetched_at": "2026-06-17T12:11:14.451337+00:00",
+    "content_hash": "cd28f50aefa0cedca2f6ace0cb5a1376f6ec2ae411ec97bdc9ab876d493f6d02",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/tuyen-sinh/tuyen-sinh-thac-si/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/tuyen-sinh/tuyen-sinh-lien-thong-van-bang-2/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/chuong-trinh-chat-luong-cao/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/khac-biet-giua-cac-chuong-trinh-dao-tao-tbd/",
+    "title": "Sự khác biệt giữa các chương trình đào tạo tại Trường Đại học Thái Bình Dương - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\khac-biet-giua-cac-chuong-trinh-dao-tao-tbd.json",
+    "local_markdown": "data\\raw\\web_pages\\khac-biet-giua-cac-chuong-trinh-dao-tao-tbd.md",
+    "last_fetched_at": "2026-06-17T12:11:19.418742+00:00",
+    "content_hash": "cc0fdb3c3b405fc475ece6a3c2f0a92ebfb9feb6461c17db1bcd30d4794356ac",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/tam-nhin-su-menh/",
+    "title": "Tầm nhìn – Sứ mệnh - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\tam-nhin-su-menh.json",
+    "local_markdown": "data\\raw\\web_pages\\tam-nhin-su-menh.md",
+    "last_fetched_at": "2026-06-17T12:11:21.640052+00:00",
+    "content_hash": "ec77811227b2bfbcc818bc48dff9b5d77ff83c040abb9084e24a27dc3a1febef",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/chien-luoc/",
+    "title": "Chiến lược - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\chien-luoc.json",
+    "local_markdown": "data\\raw\\web_pages\\chien-luoc.md",
+    "last_fetched_at": "2026-06-17T12:11:23.753017+00:00",
+    "content_hash": "a7130d5bb717727a5b7735bf7feb4d3630389dcfd2e50ecacef9b29e1185c201",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/doi-tac/",
+    "title": "Đối tác - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\doi-tac.json",
+    "local_markdown": "data\\raw\\web_pages\\doi-tac.md",
+    "last_fetched_at": "2026-06-17T12:11:26.080366+00:00",
+    "content_hash": "26045be6bc3fffe9c74bbec6abe29926875926473a137304100d1dc2bc379da4",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/cong-khai/",
+    "title": "Công khai - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\cong-khai.json",
+    "local_markdown": "data\\raw\\web_pages\\cong-khai.md",
+    "last_fetched_at": "2026-06-17T12:11:28.348542+00:00",
+    "content_hash": "6da241a01d26361f5286c0c037b8d6b5497d8c7503fff5b201ea28a19f4745f1",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/dam-bao-chat-luong/",
+    "title": "Đảm bảo Chất lượng - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\dam-bao-chat-luong.json",
+    "local_markdown": "data\\raw\\web_pages\\dam-bao-chat-luong.md",
+    "last_fetched_at": "2026-06-17T12:11:30.477035+00:00",
+    "content_hash": "ffd98f0d65dacc072b4565f9a9dc3ab063fbfad4ec8f70bc35624a57bda9f707",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/co-cau-to-chuc/",
+    "title": "Cơ cấu tổ chức - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\co-cau-to-chuc.json",
+    "local_markdown": "data\\raw\\web_pages\\co-cau-to-chuc.md",
+    "last_fetched_at": "2026-06-17T12:11:32.554722+00:00",
+    "content_hash": "71a375b388b927c0f1177b95eb5f5f67016938df5702e59857a127e9b5e40d62",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/hoi-dong-truong/",
+    "title": "Hội đồng trường - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\hoi-dong-truong.json",
+    "local_markdown": "data\\raw\\web_pages\\hoi-dong-truong.md",
+    "last_fetched_at": "2026-06-17T12:11:34.807031+00:00",
+    "content_hash": "acf8a02c9b46f5bd57518715f182f1ae568bbcd2121c270ecbdaff09fb3d0e06",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/ban-giam-hieu/",
+    "title": "Ban Giám hiệu - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\ban-giam-hieu.json",
+    "local_markdown": "data\\raw\\web_pages\\ban-giam-hieu.md",
+    "last_fetched_at": "2026-06-17T12:11:36.812961+00:00",
+    "content_hash": "11d983a044bdb3b581d49a84843aca788fcc0dd6a78b02fcb24425cc1a8c9b5b",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/ban-quan-ly/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/chuong-trinh-dai-hoc/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/chuong-trinh-sau-dai-hoc/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/chuong-trinh-quoc-te/",
+    "title": "Chương trình quốc tế - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\chuong-trinh-quoc-te.json",
+    "local_markdown": "data\\raw\\web_pages\\chuong-trinh-quoc-te.md",
+    "last_fetched_at": "2026-06-17T12:11:41.859344+00:00",
+    "content_hash": "6ab60fa7282e1d68428f1e4d3ac7b6fcd410453511cdcdce33e6b36e03ec3db8",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/hoc-vu/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/quy-trinh-quy-dinh/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/liem-chinh-hoc-thuat/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/so-tay-sinh-vien/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/ho-tro-toan-dien/",
+    "title": "Hỗ trợ toàn diện - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\sinh-vien_ho-tro-toan-dien.json",
+    "local_markdown": "data\\raw\\web_pages\\sinh-vien_ho-tro-toan-dien.md",
+    "last_fetched_at": "2026-06-17T12:11:48.034113+00:00",
+    "content_hash": "2d567ee7d2f438db606c0e9d2bef7988d65e41159b118557d80afb6740a54775",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/ky-tuc-xa/",
+    "title": "Ký túc xá - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\sinh-vien_ky-tuc-xa.json",
+    "local_markdown": "data\\raw\\web_pages\\sinh-vien_ky-tuc-xa.md",
+    "last_fetched_at": "2026-06-17T12:11:50.171571+00:00",
+    "content_hash": "48f430aa7001d5a1f8b64943f48534b965e4537a9f79e570fb7be48af570c767",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/chuong-trinh-sinh-vien/",
+    "title": "Chương trình sinh viên - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\sinh-vien_chuong-trinh-sinh-vien.json",
+    "local_markdown": "data\\raw\\web_pages\\sinh-vien_chuong-trinh-sinh-vien.md",
+    "last_fetched_at": "2026-06-17T12:11:52.154147+00:00",
+    "content_hash": "573d73c391ddb10dd052a6610301733cc1c86dad4618e66a53460715bda279fa",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/doan-hoi/",
+    "title": "Phó Giám đốc nhân sự Vietjet Air chia sẻ bí quyết phỏng vấn và định hướng nghề nghiệp - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\sinh-vien_doan-hoi.json",
+    "local_markdown": "data\\raw\\web_pages\\sinh-vien_doan-hoi.md",
+    "last_fetched_at": "2026-06-17T12:11:54.688155+00:00",
+    "content_hash": "4a295ae867c8962c5fa98bd2d2e768cd5fc7058b31a7f1231a7c6f7fca2535f7",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/cau-lac-bo/",
+    "title": "Câu lạc bộ - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\sinh-vien_cau-lac-bo.json",
+    "local_markdown": "data\\raw\\web_pages\\sinh-vien_cau-lac-bo.md",
+    "last_fetched_at": "2026-06-17T12:11:57.190056+00:00",
+    "content_hash": "6bb3ed8d737568d14f44b20c3f62a1db54803a85a75ae016473d353dc71f8a3d",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/thu-vien/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/sinh-vien/khu-phuc-hop-the-thao/",
+    "title": "",
+    "status": "failed",
+    "local_json": null,
+    "local_markdown": null,
+    "last_fetched_at": null,
+    "content_hash": null,
+    "error": "Không thể tải trang hoặc nội dung trang rỗng/quá ngắn"
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/logistics-va-quan-ly-chuoi-cung-ung/",
+    "title": "Ngành Logistics và quản lý chuỗi cung ứng - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_logistics-va-quan-ly-chuoi-cung-ung.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_logistics-va-quan-ly-chuoi-cung-ung.md",
+    "last_fetched_at": "2026-06-17T12:12:02.997696+00:00",
+    "content_hash": "cd0d5d202d5a76d0e8efa1584e20ad3c854dad5ba254a150ebc8ae2f27f2d3ca",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/truyen-thong-da-phuong-tien/",
+    "title": "Ngành Truyền thông đa phương tiện - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_truyen-thong-da-phuong-tien.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_truyen-thong-da-phuong-tien.md",
+    "last_fetched_at": "2026-06-17T12:12:05.016588+00:00",
+    "content_hash": "efa5ce8d9bce1475688615297f282a78e64aa932a0af6b19dea5dfcaf926e537",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/thiet-ke-do-hoa/",
+    "title": "Ngành Thiết kế đồ họa - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_thiet-ke-do-hoa.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_thiet-ke-do-hoa.md",
+    "last_fetched_at": "2026-06-17T12:12:06.963395+00:00",
+    "content_hash": "f85d20c721ec8e37dded349e08d261687a58e5ce29af4af44dd0a4eda6005c78",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/quan-tri-khach-san/",
+    "title": "Ngành Quản trị khách sạn - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_quan-tri-khach-san.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_quan-tri-khach-san.md",
+    "last_fetched_at": "2026-06-17T12:12:09.111169+00:00",
+    "content_hash": "10d3f651c2b069682164c8250846ca28b1457ff37067d1314b51534cabf03657",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/tai-chinh-ngan-hang/",
+    "title": "Ngành Tài chính - Ngân hàng - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_tai-chinh-ngan-hang.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_tai-chinh-ngan-hang.md",
+    "last_fetched_at": "2026-06-17T12:12:11.137731+00:00",
+    "content_hash": "3c497b47e3c17b9bfad9a2f3325ec8bb9c0a4188a2c7ff037ccbfad06867324d",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/du-lich/",
+    "title": "Ngành Du lịch - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_du-lich.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_du-lich.md",
+    "last_fetched_at": "2026-06-17T12:12:13.154203+00:00",
+    "content_hash": "2290ad610a069cbd38a9f3a64c07386bdf2555489253d9376be20f2357e78213",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/marketing/",
+    "title": "Ngành Marketing - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_marketing.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_marketing.md",
+    "last_fetched_at": "2026-06-17T12:12:15.372523+00:00",
+    "content_hash": "8aaa9c93022d1c345bf6edd8e1da07ff3480c620b1bf08aff702d11fa2ed7c70",
+    "error": null
+  },
+  {
+    "url": "https://tbd.edu.vn/nganh-hoc/quan-tri-kinh-doanh/",
+    "title": "Ngành Quản trị Kinh doanh - Trường Đại học Thái Bình Dương",
+    "status": "success",
+    "local_json": "data\\raw\\web_pages\\nganh-hoc_quan-tri-kinh-doanh.json",
+    "local_markdown": "data\\raw\\web_pages\\nganh-hoc_quan-tri-kinh-doanh.md",
+    "last_fetched_at": "2026-06-17T12:12:17.709189+00:00",
+    "content_hash": "dc7be9f670190dfba9fd124b54b21537c1c151b3fe690a11ace2e086082fdb86",
     "error": null
   }
 ]
